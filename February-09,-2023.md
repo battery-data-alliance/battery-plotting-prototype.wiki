@@ -1,4 +1,4 @@
-# Information needed for Publishing tickets
+# Information needed for Publishing Tickets
 ## Improve Legend
     1. For each sample, show two lines(traces) 
     On graph instead of rotating on bottom.
