@@ -9,8 +9,8 @@ Community calls will be held on
 [AmpLabs Community Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
 
 
-## Week of February 13th, 2023
-
+# Week of February 13th, 2023
+## Agenda
 ### Active Discussions
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
 2. [Native Integration between GA + AmpLabs](https://github.com/amplabs-ai/amplabs/discussions/33)
@@ -28,6 +28,7 @@ Community calls will be held on
 6. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
 
 
+## Meeting Minutes
 [Transcript From 2023_02_14 Meeting](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
 
 ### Action Items
