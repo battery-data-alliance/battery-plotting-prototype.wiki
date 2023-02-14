@@ -6,7 +6,7 @@ Community calls will be held on
 
 **Thursdays at 5PM PT**
 
-[AmpLabs Community Zoom Link](https://us06web.zoom.us/j/5456577575?pwd=OGRTMlV3d3BpSUlPWVAyOU90b20yUT09)
+[AmpLabs Community Google Meet Link](https://meet.google.com/quf-bzqg-pek](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
 
 
 ## Week of February 13th, 2023
