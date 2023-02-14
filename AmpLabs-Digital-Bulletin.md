@@ -1,15 +1,19 @@
 # Welcome to AmpLabs Community! 
 
-Community calls are held on
+### Community Office Hours
 
-**Tuesdays at 8AM PT** 
+If you are interested in designing and developing AmpLabs Service and API, you may be interested in attending the AmpLabs Developer Office Hours on 
+
+**Tuesdays at 8AM PT**
+ 
+If you are interested in contributing to the AmpLabs Data Repository, Dashboard Standard or User Experience, you may be interested in attending the AmpLabs End User Office Hours on 
 
 **Thursdays at 5PM PT**
 
-[AmpLabs Community Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
+[AmpLabs Community Office Hours Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
 
 
-# Week of February 13th, 2023
+# February 2023
 ## Agenda
 ### Active Discussions
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
@@ -24,7 +28,7 @@ See other [Open Discussions](https://github.com/amplabs-ai/amplabs/discussions)
 See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 
 ## Virtual Meeting Minutes
-### [Transcript](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
+### [Transcript 2023_02_14](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
 
 ### Action Items
 * Review Galvanlayser and Battery API code base to prepare for call
