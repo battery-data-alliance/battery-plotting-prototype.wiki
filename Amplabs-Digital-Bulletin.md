@@ -1,9 +1,14 @@
 # Welcome to AmpLabs Community! 
 
-## Week of February 13 2023
-### Announcement
-Community call will be on 
-Tuesdays at 8AM PT & Thursdays at 5PM PT
+Community calls will be held on 
+
+**Tuesdays at 8AM PT** 
+
+**Thursdays at 5PM PT**
+
+## Week of February 13th, 2023
+
+
 [AmpLabs Community Zoom Link](https://us06web.zoom.us/j/5456577575?pwd=OGRTMlV3d3BpSUlPWVAyOU90b20yUT09)
 
 This week's discussions are the following:
