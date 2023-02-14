@@ -10,7 +10,7 @@ If you are interested in contributing to the AmpLabs Data Repository, Dashboard 
 
 **Thursdays at 5PM PT**
 
-[AmpLabs Community Office Hours Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
+[AmpLabs Community Office Hours Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
 
 All of our meetings have 3 goals
 1. Give updates since the previous meeting
