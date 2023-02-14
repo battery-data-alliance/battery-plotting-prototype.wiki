@@ -1,6 +1,6 @@
 # Welcome to Amplabs Community! 
 
-## February 13-17 2023
+## Week of February 13 2023
 ### Announcement
 Community call will be on Tuesdays 8AM PT
 
