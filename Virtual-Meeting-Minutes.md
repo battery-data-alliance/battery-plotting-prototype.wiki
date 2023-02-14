@@ -1,1 +1,0 @@
-AmpLabs Meeting Minutes
