@@ -13,7 +13,7 @@ Although our work is primarily asynchronously, we also have Weekly Virtual Meeti
 
 More information about upcoming virtual community meetings including agendas and meeting minutes can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
 
-Join us on the Battery Street Slack!
+Join us on the [Battery Street Slack](https://join.slack.com/t/battery-street/shared_invite/zt-1pbh6mmdw-Em38e4boj4MAIRHDl_KYpg)!
 
 Thank you for your interest in our community. See you soon!
 
