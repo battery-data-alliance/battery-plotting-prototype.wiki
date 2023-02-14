@@ -3,9 +3,17 @@ Welcome to the AmpLabs Community Wiki!
 
 AmpLabs is a global community and works asynchronously to that end we leverage [GitHub Discussions](https://github.com/amplabs-ai/amplabs/discussions) to track conversations and [GitHub Issues](https://github.com/amplabs-ai/amplabs/issues) to track changes to the repos.
 
-Although our work is primarily asynchronously, we also have weekly virtual meetings. 
+Although our work is primarily asynchronously, we also have Weekly Virtual Meetings: 
 
-Information about upcoming virtual community meetings including agendas and meeting minutes can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
+**Tuesdays at 8AM PT** 
+
+**Thursdays at 5PM PT**
+
+[AmpLabs Community Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
+
+More information about upcoming virtual community meetings including agendas and meeting minutes can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
+
+Join us on the Battery Street Slack!
 
 Thank you for your interest in our community. See you soon!
 
