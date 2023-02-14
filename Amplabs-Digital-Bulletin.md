@@ -13,7 +13,7 @@ Community calls will be held on
 
 This week's discussions are the following:
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
-2 [Link to Github](https://github.com/amplabs-ai/amplabs/discussions/10#discussion-4810305)
+2. [Link to Github](https://github.com/amplabs-ai/amplabs/discussions/10#discussion-4810305)
 3. [Repo Taxonomy](https://github.com/amplabs-ai/amplabs/discussions/20)
 4. [Native Integration between PyBamm + Amplabs](https://github.com/amplabs-ai/amplabs/discussions/27) 
 5. [Native Integration between BEEP + Amplabs](https://github.com/amplabs-ai/amplabs/discussions/28) 
