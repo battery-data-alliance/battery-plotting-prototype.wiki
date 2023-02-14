@@ -11,7 +11,7 @@ Community calls will be held on
 
 ## Week of February 13th, 2023
 
-### Active Discussions:
+### Active Discussions
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
 2. [Native Integration between GA + AmpLabs](https://github.com/amplabs-ai/amplabs/discussions/33)
 3. [Link to Github](https://github.com/amplabs-ai/amplabs/discussions/10#discussion-4810305)
@@ -19,7 +19,7 @@ Community calls will be held on
 5. [Native Integration between PyBamm + Amplabs](https://github.com/amplabs-ai/amplabs/discussions/27) 
 6. [Native Integration between BEEP + Amplabs](https://github.com/amplabs-ai/amplabs/discussions/28) 
 
-### Active Issues:
+### Active Issues
 1. [Best Color Scheme](https://github.com/amplabs-ai/ampcloud-service/issues/50)
 2. [Plot Design](https://github.com/amplabs-ai/ampcloud-service/issues/49)
 3. [Cursor/Tool Tip Behavior](https://github.com/amplabs-ai/ampcloud-service/issues/48)
