@@ -2,13 +2,13 @@
 
 ### Community Office Hours
 
-If you are interested in designing and developing AmpLabs Services, APIs and SDKs, you may be interested in attending the **AmpLabs Developer Office Hours** on 
+If you are interested in designing and developing AmpLabs Services, APIs and SDKs, you may be interested in attending
 
-**Tuesdays at 8AM PT**
+**AmpLabs Developer Office Hours on Tuesdays @ 8AM PT**
  
-If you are interested in contributing to the AmpLabs Data Repository, Dashboard Standards or improving the User Experience, you may be interested in attending the **AmpLabs End-User Office Hours** on 
+If you are interested in contributing to the AmpLabs Data Repository, Dashboard Standards or improving the User Experience, you may be interested in attending  
 
-**Thursdays at 5PM PT**
+**AmpLabs End-User Office Hours on Thursdays @ 5PM PT**
 
 [Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
 
