@@ -26,3 +26,13 @@ Active Issues
 4. [Reduce Toolbar](https://github.com/amplabs-ai/ampcloud-service/issues/47)
 5. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
 6. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
+
+
+[Transcript From 2023_02_14 Meeting](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
+
+### Action Items
+* Review Galvanlayser and Battery API code base to prepare for call
+* https://github.com/Battery-Intelligence-Lab/galvanalyser
+* https://github.com/martinjrobins/battery-api
+* Comment on Open Issues - https://github.com/amplabs-ai/amplabs/issues
+* Comment on Open Discussions - https://github.com/amplabs-ai/amplabs/discussions
