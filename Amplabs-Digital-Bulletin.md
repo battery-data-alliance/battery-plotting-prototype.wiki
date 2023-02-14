@@ -3,8 +3,7 @@
 ## Week of February 13 2023
 ### Announcement
 Community call will be on 
-Tuesdays at 8AM PT 
-Thursdays at 5PM PT
+Tuesdays at 8AM PT & Thursdays at 5PM PT
 [AmpLabs Community Zoom Link](https://us06web.zoom.us/j/5456577575?pwd=OGRTMlV3d3BpSUlPWVAyOU90b20yUT09)
 
 This week's discussions are the following:
