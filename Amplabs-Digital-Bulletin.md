@@ -17,9 +17,11 @@ This week's discussions are the following:
 3. [Repo Taxonomy](https://github.com/amplabs-ai/amplabs/discussions/20)
 4. [Native Integration between PyBamm + Amplabs](https://github.com/amplabs-ai/amplabs/discussions/27) 
 5. [Native Integration between BEEP + Amplabs](https://github.com/amplabs-ai/amplabs/discussions/28) 
-6. [Best Color Scheme](https://github.com/amplabs-ai/ampcloud-service/issues/50)
-7. [Plot Design](https://github.com/amplabs-ai/ampcloud-service/issues/49)
-8. [Cursor/Tool Tip Behavior](https://github.com/amplabs-ai/ampcloud-service/issues/48)
-9. [Reduce Toolbar](https://github.com/amplabs-ai/ampcloud-service/issues/47)
-10. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
-11. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
+
+Active Issues
+1. [Best Color Scheme](https://github.com/amplabs-ai/ampcloud-service/issues/50)
+2. [Plot Design](https://github.com/amplabs-ai/ampcloud-service/issues/49)
+3. [Cursor/Tool Tip Behavior](https://github.com/amplabs-ai/ampcloud-service/issues/48)
+4. [Reduce Toolbar](https://github.com/amplabs-ai/ampcloud-service/issues/47)
+5. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
+6. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
