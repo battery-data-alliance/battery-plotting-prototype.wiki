@@ -29,7 +29,8 @@ Community calls will be held on
 
 
 ## Meeting Minutes
-[Transcript From 2023_02_14 Meeting](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
+### Transcript
+[2023_02_14 Meeting](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
 
 ### Action Items
 * Review Galvanlayser and Battery API code base to prepare for call
