@@ -21,7 +21,7 @@ All of our meetings have the same standing agenda with 3 key goals
 # Week of February 12th 2023
 ## Agenda
 ### Announcements
-- Change in Meeting Day from Friday to Tuesdays, same time 8AM PT
+- Change Developer Office Hours Virtual Meeting Day from Friday to Tuesdays, same time 8AM PT
 
 ### Active Discussions
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
