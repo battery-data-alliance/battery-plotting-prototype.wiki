@@ -15,18 +15,16 @@ Community calls are held on
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
 2. [Native Integration between GA + AmpLabs](https://github.com/amplabs-ai/amplabs/discussions/33)
 
+See other [Open Discussions](https://github.com/amplabs-ai/amplabs/discussions)
+
 ### Open Issues
-1. [Best Color Scheme](https://github.com/amplabs-ai/ampcloud-service/issues/50)
-2. [Plot Design](https://github.com/amplabs-ai/ampcloud-service/issues/49)
-3. [Cursor/Tool Tip Behavior](https://github.com/amplabs-ai/ampcloud-service/issues/48)
-4. [Reduce Toolbar](https://github.com/amplabs-ai/ampcloud-service/issues/47)
-5. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
-6. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
+1. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
+2. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
 
+See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 
-## Meeting Minutes
-### Transcript
-[2023_02_14 Meeting](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
+## Virtual Meeting Minutes
+### [Transcript](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
 
 ### Action Items
 * Review Galvanlayser and Battery API code base to prepare for call
