@@ -20,6 +20,9 @@ All of our meetings have 3 goals
 
 # Week of February 12th 2023
 ## Agenda
+### Announcements
+- Change in Meeting Day from Friday to Tuesdays, same time 8AM PT
+
 ### Active Discussions
 1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
 2. [Native Integration between GA + AmpLabs](https://github.com/amplabs-ai/amplabs/discussions/33)
