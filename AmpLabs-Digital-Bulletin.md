@@ -32,7 +32,7 @@ Active Issues
 
 ### Action Items
 * Review Galvanlayser and Battery API code base to prepare for call
-* https://github.com/Battery-Intelligence-Lab/galvanalyser
-* https://github.com/martinjrobins/battery-api
+  * https://github.com/Battery-Intelligence-Lab/galvanalyser
+  * https://github.com/martinjrobins/battery-api
 * Comment on Open Issues - https://github.com/amplabs-ai/amplabs/issues
 * Comment on Open Discussions - https://github.com/amplabs-ai/amplabs/discussions
