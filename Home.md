@@ -5,12 +5,12 @@ AmpLabs is a global community and works asynchronously to that end we leverage [
 
 Although our work is primarily asynchronously, we also have Weekly Virtual Meetings: 
 
-**Tuesdays at 8AM PT** 
+* **Tuesdays at 8AM PT** 
 
-**Thursdays at 5PM PT**
+* **Thursdays at 5PM PT**
 
 
-More information about upcoming virtual community meetings including agendas and meeting minutes can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
+More information about upcoming virtual community meetings including **agendas** and **meeting minutes** can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
 
 Join us on the [Battery Street Slack](https://battery-street.slack.com/archives/C03LVH8AN93)!
 
