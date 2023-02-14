@@ -12,8 +12,8 @@ If you are interested in contributing to the AmpLabs Data Repository, Dashboard 
 
 [Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
 
-All of our meetings have 3 goals
-1. Give updates since the previous meeting
+All of our meetings have the standing agenda with 3 goals
+1. Give development updates since the previous meeting
 2. Review GitHub Discussions, identify topics that are ready to become new GitHub Issues
 3. Discuss open GitHub Issues, add detail that make them ready for development 
 
