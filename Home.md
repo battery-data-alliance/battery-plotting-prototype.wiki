@@ -5,7 +5,7 @@ AmpLabs is a global community and works asynchronously to that end we leverage [
 
 Although our work is primarily asynchronously, we also have weekly virtual meetings. 
 
-Information about upcoming virtual community meetings including [Agendas](https://github.com/amplabs-ai/amplabs/wiki/Amplabs-Digital-Bulletin) and [Meeting Minutes](https://github.com/amplabs-ai/amplabs/wiki/Meeting-Minutes) can be found here.
+Information about upcoming virtual community meetings including agendas and meeting minutes can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
 
 Thank you for your interest in our community. See you soon!
 
