@@ -41,10 +41,10 @@ See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 
 ### 2023_02_16 Notes (No Transcript)
 - Valentin from PyBamm & IonWorks visited to discuss Open Source development
-  - Open API Collaboration, path to adopt singular API (https://github.com/martinjrobins/battery-api)
+  - Open API Collaboration, [Battery API](https://github.com/martinjrobins/battery-api) is an opportunity to collaborate and come to consensus as a community.
 
 ### Action Items
-* Review Galvanlayser and Battery API code base to prepare for call
+* Review Galvanlayser and Battery API code base to prepare for collaboration discussion
   * https://github.com/Battery-Intelligence-Lab/galvanalyser
   * https://github.com/martinjrobins/battery-api
 * Comment on Open Issues - https://github.com/amplabs-ai/amplabs/issues
