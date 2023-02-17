@@ -37,9 +37,9 @@ See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 
 ## Virtual Meeting Minutes
 
-### [Transcript 2023_02_14](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
+### [2023_02_14 Transcript](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
 
-### Notes from 2023_02_16 (No Transcript)
+### 2023_02_16 Notes (No Transcript)
 - Spoke with Valentin from PyBamm & IonWorks about Open Source development & collaboration
   - Open API Collaboration, path to adopt singular API (https://github.com/martinjrobins/battery-api)
 
