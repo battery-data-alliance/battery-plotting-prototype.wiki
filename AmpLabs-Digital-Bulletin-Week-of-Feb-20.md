@@ -1,0 +1,37 @@
+# Welcome to AmpLabs Community! 
+
+### Community Office Hours
+
+If you are interested in designing and developing AmpLabs Services, APIs and SDKs, you may be interested in attending
+
+**AmpLabs Developer Office Hours on Tuesdays @ 8AM PT**
+ 
+If you are interested in contributing to the AmpLabs Data Repository, Dashboard Standards or improving the User Experience, you may be interested in attending  
+
+**AmpLabs End-User Office Hours on Thursdays @ 5PM PT**
+
+[Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
+
+All of our meetings have the same standing agenda with 3 key goals
+1. Announcements, Give development and administrative updates since the previous meeting 
+2. Discussions, identify GitHub Discussions that are ready to become new GitHub Issues
+3. Issues, review and assign GitHub Issues to individuals for development 
+
+
+# Week of February 20th 2023
+## Agenda
+### Announcements
+- None
+
+### Active Discussions
+1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
+2. [Native Integration between GA + AmpLabs](https://github.com/amplabs-ai/amplabs/discussions/33)
+
+See other [Open Discussions](https://github.com/amplabs-ai/amplabs/discussions)
+
+### Open Issues
+1. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
+2. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
+
+See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
+
