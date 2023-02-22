@@ -23,7 +23,7 @@ All of our meetings have the same standing agenda with 3 key goals
 
 # Week of February 20th 2023
 ## Agenda
-### Announcements
+**Announcements**
 - None
 
 **Active Discussions**
@@ -58,9 +58,9 @@ See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 
 ## Virtual Meeting Minutes
 
-### [2023_02_14 Transcript](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
+[2023_02_14 Transcript](https://github.com/amplabs-ai/amplabs/files/10736235/2023_02_14.txt)
 
-### 2023_02_16 Notes (No Transcript)
+2023_02_16 Notes (No Transcript)
 - Valentin from PyBamm & IonWorks visited to discuss Open Source development
   - Open API Collaboration, [Battery API](https://github.com/martinjrobins/battery-api) is an opportunity to collaborate and come to consensus as a community.
 
