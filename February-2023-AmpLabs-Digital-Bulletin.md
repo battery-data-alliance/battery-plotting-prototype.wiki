@@ -1,3 +1,4 @@
+
 # Welcome to AmpLabs Community! 
 
 ### Community Office Hours
@@ -17,6 +18,24 @@ All of our meetings have the same standing agenda with 3 key goals
 2. Discussions, identify GitHub Discussions that are ready to become new GitHub Issues
 3. Issues, review and assign GitHub Issues to individuals for development 
 
+
+# Week of February 20th 2023
+## Agenda
+### Announcements
+- None
+
+### Active Discussions
+1. [Initialization - Brainstorming](https://github.com/amplabs-ai/amplabs/discussions/9) 
+2. [Native Integration between GA + AmpLabs](https://github.com/amplabs-ai/amplabs/discussions/33)
+
+See other [Open Discussions](https://github.com/amplabs-ai/amplabs/discussions)
+
+### Open Issues
+1. [Fix Aspect Ratio](https://github.com/amplabs-ai/ampcloud-service/issues/46) 
+2. [Improve Legend](https://github.com/amplabs-ai/ampcloud-service/issues/45)
+
+See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
+## Virtual Meeting Minutes
 
 # Week of February 12th 2023
 ## Agenda
