@@ -10,7 +10,7 @@ Although our work is primarily asynchronously, we also have Weekly Virtual Meeti
 * **Thursdays at 5PM PT**
 
 
-More information about upcoming virtual community meetings including **agendas** and **meeting minutes** can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/AmpLabs-Digital-Bulletin).
+More information about upcoming virtual community meetings including **agendas** and **meeting minutes** can be found on [AmpLabs Digital Bulletin](https://github.com/amplabs-ai/amplabs/wiki/2023-AmpLabs-Digital-Bulletin).
 
 Join us on the [Battery Street Slack](https://battery-street.slack.com/archives/C03LVH8AN93)!
 
