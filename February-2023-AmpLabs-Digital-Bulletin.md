@@ -13,7 +13,7 @@ If you are interested in contributing to the AmpLabs Data Repository, Dashboard 
 
 **AmpLabs End-User Office Hours on Thursdays @ 5PM PT**
 
-[Google Meet Link](https://www.google.com/url?q=https://meet.google.com/quf-bzqg-pek&sa=D&source=calendar&ust=1676779954271591&usg=AOvVaw2_MJr_zTFVKV6niq1hTb3-)
+[Calendar Event](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=cDgybXEyNTc5bmhycHN0aHRtM2xqajI3cDVfMjAyMzAzMDNUMDEwMDAwWiBjX2JlYWY0ZjcwNTE1MzkwNjcyNDdjODE1ODUwOTI5OGExM2E2ZThkNTFjMzdhYjM5MGJkZGJjMzA2YTg2MDZhMWZAZw&tmsrc=c_beaf4f7051539067247c8158509298a13a6e8d51c37ab390bddbc306a8606a1f%40group.calendar.google.com&scp=ALL)
 
 All of our meetings have the same standing agenda with 3 key goals
 1. Announcements, Give development and administrative updates since the previous meeting 
