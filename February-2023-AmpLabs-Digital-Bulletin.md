@@ -6,6 +6,8 @@
 If you are interested in designing and developing AmpLabs Services, APIs and SDKs, you may be interested in attending
 
 **AmpLabs Developer Office Hours on Tuesdays @ 8AM PT**
+
+[Calendar Event](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=Xzg4cjM4YzlpNzRwazRiYTQ4aDBrMmI5azZsMjMwYjlvNjEyMzZiOWs4Z3MzaWdhMjc0bzNjY3BuNmNfMjAyMzAyMjhUMTYwMDAwWiBjX2JlYWY0ZjcwNTE1MzkwNjcyNDdjODE1ODUwOTI5OGExM2E2ZThkNTFjMzdhYjM5MGJkZGJjMzA2YTg2MDZhMWZAZw&tmsrc=c_beaf4f7051539067247c8158509298a13a6e8d51c37ab390bddbc306a8606a1f%40group.calendar.google.com&scp=ALL)
  
 If you are interested in contributing to the AmpLabs Data Repository, Dashboard Standards or improving the User Experience, you may be interested in attending  
 
