@@ -39,6 +39,9 @@ See other [Open Discussions](https://github.com/amplabs-ai/amplabs/discussions)
 See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 ## Virtual Meeting Minutes
 
+Please see [Meeting Notes](https://github.com/amplabs-ai/amplabs/discussions/33#discussioncomment-5154873)
+
+
 # Week of February 20th 2023
 ## Agenda
 **Announcements**
@@ -56,6 +59,8 @@ See other [Open Discussions](https://github.com/amplabs-ai/amplabs/discussions)
 
 See other [Open Issues](https://github.com/amplabs-ai/amplabs/issues)
 ## Virtual Meeting Minutes
+
+Please see [Galvanalyser Meeting Update](https://github.com/amplabs-ai/amplabs/discussions/33#discussioncomment-5097186)
 
 # Week of February 12th 2023
 ## Agenda
