@@ -1,7 +1,7 @@
 
-# Welcome to AmpLabs Community! 
+# Welcome! 
 
-### Community Office Hours
+### Weekly Office Hours
 
 If you are interested in designing and developing AmpLabs Services, APIs and SDKs, you may be interested in attending
 
