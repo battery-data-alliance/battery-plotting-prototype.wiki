@@ -7,7 +7,7 @@ Although our work is primarily asynchronously, we also have Weekly Virtual Meeti
 
 Catch up on previous meeting activities by reading our [Meeting Minutes](https://docs.google.com/document/d/e/2PACX-1vR9HrRyJF34u5z2TJgwYZ-73sJ_7jj9HAhjxEP9GXIgoKdAjd1S5_ib9J3XdOQ1eM8x23-qdK4jL_Df/pub)
 
-### Join us for our next Weekly Virtual Meeting
+**Join us for our next Weekly Virtual Meeting**
 
 [**AmpLabs Developer Office Hours on Tuesdays @ 8AM PT**](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=Xzg4cjM4YzlpNzRwazRiYTQ4aDBrMmI5azZsMjMwYjlvNjEyMzZiOWs4Z3MzaWdhMjc0bzNjY3BuNmNfMjAyMzAyMjhUMTYwMDAwWiBjX2JlYWY0ZjcwNTE1MzkwNjcyNDdjODE1ODUwOTI5OGExM2E2ZThkNTFjMzdhYjM5MGJkZGJjMzA2YTg2MDZhMWZAZw&tmsrc=c_beaf4f7051539067247c8158509298a13a6e8d51c37ab390bddbc306a8606a1f%40group.calendar.google.com&scp=ALL) 
 
